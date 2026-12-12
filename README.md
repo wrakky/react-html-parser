@@ -1,9 +1,7 @@
-# github-exporter
+# react-html-parser
 
-**Security research placeholder.**
+This repository is being reconstructed.
 
-This repository URL is referenced by an official vendor page: https://grafana.com/blog/get-started-with-prometheus-with-these-three-easy-projects/
+If you arrived here from developer.okta.com, note that the original project has moved to https://github.com/peternewnham/react-html-parser
 
-The original GitHub namespace  was re-registered solely to demonstrate
-broken-link/namespace hijacking and will be transferred or removed upon request.
-Nothing malicious is hosted here.
+(Neutral security-research placeholder.)
